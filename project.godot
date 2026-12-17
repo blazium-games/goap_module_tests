@@ -11,9 +11,8 @@ config_version=5
 [application]
 
 config/name="GOAP Module Tests"
-run/main_scene="res://tests/test_goap_agent.gd"
 config/features=PackedStringArray("4.3", "Forward Plus")
 
-[editor_plugins]
+[autowork]
 
-enabled=PackedStringArray("res://addons/autowork/plugin.cfg")
+run_tests_on_startup=false
